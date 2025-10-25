@@ -11,4 +11,8 @@ test('has title', async ({ page }) => {
 
   await page.waitForTimeout(5000);
 
+  // Create new push
+
+  await page.goto('https://www.google.com');
+
 });
